@@ -1,0 +1,16 @@
+C:\Users\mikoq\source\repos\RandomNumberGenerator\bin\Debug\net8.0-windows\RandomNumberGenerator.exe
+C:\Users\mikoq\source\repos\RandomNumberGenerator\bin\Debug\net8.0-windows\RandomNumberGenerator.deps.json
+C:\Users\mikoq\source\repos\RandomNumberGenerator\bin\Debug\net8.0-windows\RandomNumberGenerator.runtimeconfig.json
+C:\Users\mikoq\source\repos\RandomNumberGenerator\bin\Debug\net8.0-windows\RandomNumberGenerator.dll
+C:\Users\mikoq\source\repos\RandomNumberGenerator\bin\Debug\net8.0-windows\RandomNumberGenerator.pdb
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.Form1.resources
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.csproj.GenerateResource.cache
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.AssemblyInfoInputs.cache
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.AssemblyInfo.cs
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.csproj.CoreCompileInputs.cache
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.dll
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\refint\RandomNumberGenerator.dll
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.pdb
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\RandomNumberGenerator.genruntimeconfig.cache
+C:\Users\mikoq\source\repos\RandomNumberGenerator\obj\Debug\net8.0-windows\ref\RandomNumberGenerator.dll
